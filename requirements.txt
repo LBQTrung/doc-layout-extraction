@@ -1,0 +1,16 @@
+opencv-python-headless==5.0.0.93
+numpy==2.4.6
+pillow==12.3.0
+docling==2.112.0
+# docling imports pypdfium2 at import time but does not declare it in its
+# metadata (docling/utils/pdf_outline.py) — pin it explicitly or a fresh
+# install can fail with ModuleNotFoundError.
+pypdfium2==5.11.0
+pytesseract==0.3.13
+jdeskew==0.3.0
+pytest==9.1.1
+zai-sdk
+python-dotenv==1.2.2
+# Optional, only for process_document_photo(dewarp=True) — cubic-sheet
+# dewarping with grayscale output:
+#   pip install page-dewarp==0.3.4

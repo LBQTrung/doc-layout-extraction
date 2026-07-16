@@ -36,6 +36,11 @@ htmlcov/
 pip-log.txt
 pip-delete-this-directory.txt
 
+# Generated demo output
+tests/images/processed/
+extracted/
+.agents/
+
 # IDEs / Editors
 .vscode/
 .idea/
